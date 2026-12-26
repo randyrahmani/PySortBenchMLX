@@ -6,8 +6,10 @@ def run_gpu_sort_for_duration(duration_seconds=300, array_size=20_000_000):
         print("Metal GPU is not available on this machine.")
         return
 
+    print("--------------------------------------------")
     print(f"Starting GPU sort loop for {duration_seconds // 60} minutes ({duration_seconds}s)...")
-    print(f"Sorting {array_size:,} float32 elements per iteration.\n")
+    print(f"Sorting {array_size:,} float32 elements per iteration.")
+    print("--------------------------------------------\n")
 
     start_time = time.time()
     end_time = start_time + duration_seconds
